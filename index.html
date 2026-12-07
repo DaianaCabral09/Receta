@@ -3,7 +3,28 @@
   <head>
     <meta charset="utf-8">
     <title>Receta</title>
+<script>
+  alert("¡Bienvenido/a a Pizzas Deliciosas!");
+</script>
     <link rel="stylesheet" href="./css/estilos.css">
+    <style>
+.barra-pizzas {
+  text-align: center !important;
+  padding: 10px !important;
+  background: white !important;
+}
+.barra-pizzas a {
+  display: inline-block !important;
+  text-decoration: none !important;
+  color: #666 !important;
+  font-size: 13px !important;
+  font-weight: bold !important;
+  background: #FFC107 !important;
+  padding: 7px 12px !important;
+  margin: 3px !important;
+  border-radius: 20px !important;
+}
+</style>
   </head>
   <body>
     <header class= "header">
@@ -11,6 +32,7 @@
       <img src="./img/logo.jpg" alt="logo pizzas">
      </div>
      <h1 class= "titulo-header">Pizzas Deliciosas</h1>
+<button onclick="modoAccesible()">Modo Accesible</button>
      <div class="redes-header">
        <a href="https://www.instagram.com/"target="_blank"> <img src="./img/instagram.jpg" alt="instagram">
      </a>
@@ -28,11 +50,12 @@
   <a href="contactos.html">Contacto</a>
 </nav>
   <div class="barra-pizzas">
+    <p style="text-align:center; font-size:16px; color:#333; margin-bottom:5px;">¿Querés ver cómo hacemos nuestras pizzas? <br> Mirá nuestros videos paso a paso 👇</p>
 
   <div class="links-videos">
-    <a href="https://www.youtube.com/watch?v=s6tRpaMTQMo" target="_blank">🍕 Pizza Muzzarella</a>
-    <a href="https://www.youtube.com/watch?v=TdBnnVsQk3w" target="_blank">🧅 Fugazzeta</a>
-    <a href="https://www.youtube.com/watch?v=0gqN2W7dMjs" target="_blank">🌶️ Pizza Calabresa</a>
+    <a href="https://www.youtube.com/watch?v=s6tRpaMTQMo" target="_blank"> Pizza Muzzarella</a>
+    <a href="https://www.youtube.com/watch?v=TdBnnVsQk3w" target="_blank"> Fugazzeta</a>
+    <a href="https://www.youtube.com/watch?v=0gqN2W7dMjs" target="_blank"> Pizza Calabresa</a>
   </div>
 </div>
 </div>
@@ -65,6 +88,26 @@
         <br>
         <audio controls src="./audio/piano.mp3">
           </audio>
+          <div class="card">
+  <img src="./img/italia1.jpg" alt="Gastronomía Italiana">
+  <p class="card-titulo">Gastronomía Italiana</p>
+  <p class="card-texto">La gastronomía italiana, riquísima en ingredientes y llena de sabores.</p>
+  <a class="boton" href="#">Sabores Italianos</a>
+</div>
+
+<div class="card">
+  <img src="./img/italia2.jpg" alt="Turismo en Italia">
+  <p class="card-titulo">Turismo en Italia</p>
+  <p class="card-texto">Italia nos ofrece un sin fín de destinos únicos. Conocé los más visitados.</p>
+  <a class="boton" href="#">Viajá por Italia</a>
+</div>
+
+<div class="card">
+  <img src="./img/italia3.jpg" alt="Pizzerías del Mundo">
+  <p class="card-titulo">Pizzerías del Mundo</p>
+  <p class="card-texto">Cada región, ciudad o pueblo tiene una historia para contar arriba de su mesa.</p>
+  <a class="boton" href="#">Sabor Italiano</a>
+</div>
           <footer class="footer">
   <div class="mapa">
     <iframe
@@ -82,13 +125,24 @@
     <a href="https://www.facebook.com/" target="_blank"><img src="./img/facebook.jpg" alt="Facebook"></a>
     <a href="https://www.youtube.com/" target="_blank"><img src="./img/youtube.jpg" alt="Youtube"></a>
   </div>
-
   <div class="contacto">
     <p><strong>Contacto</strong></p>
     <p>Bella Vista, Buenos Aires</p>
     <p>Teléfono: <a href="tel:+541126534203">11 2653-4203</a></p>
     <p><a href="https://wa.me/541126534203" target="_blank">Escribime por WhatsApp</a></p>
   </div>
+  <button onclick="mostrarCreador()">Datos del creador</button>
 </footer>
+<script>
+  function mostrarCreador() {
+    alert("Sitio creado por: Daiana Cabral\nCurso: Potrero Digital - Programación\nReceta: Pizzas Deliciosas\nAño: 2026");
+  }
+</script>
+</footer>
+<script>
+  function modoAccesible() {
+    document.body.classList.toggle("modo-oscuro");
+  }
+</script>
   </body>
 </html>
